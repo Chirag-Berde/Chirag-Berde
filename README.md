@@ -17,7 +17,7 @@
 
 - 📫 How to reach me **chirag.berde@gmail.com**
 
-- 📄 Know about my experiences [https://chirag-berde-porfolio.netlify.app/](https://chirag-berde-porfolio.netlify.app/)
+- 📄 Know about my experiences [https://chirag-berde-portfolio.netlify.app/](https://chirag-berde-portfolio.netlify.app/)
 
 - ⚡ Fun fact **Do What is difficult!!**
 
