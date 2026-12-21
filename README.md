@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://chirag-berde-portfolio.netlify.app/" target="_blank">
-    <img src="https://github.com/Chirag-Berde/Chirag-Berde/blob/main/github-profile.png?raw=true" alt="Chirag Berde" title="Scan to explore" width="100%" />
+    <img src="https://github.com/Chirag-Berde/Chirag-Berde/blob/main/chirag-berde-profile.png?raw=true" alt="Chirag Berde" title="Scan to explore" width="100%" />
   </a>
 
   <h1><code>@chirag-berde/frontend-engineer</code></h1>
